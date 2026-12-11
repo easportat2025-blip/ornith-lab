@@ -1,0 +1,84 @@
+{
+ "ts": 1796949986.3015437,
+ "iso": "2026-12-11T00:46:26",
+ "host": "github-actions",
+ "account": "dieniw",
+ "active": [],
+ "results": [
+  {
+   "ref": "dieniw/ornith-gui-sft-v25b",
+   "path": "phase13-gui/kernel_v25b",
+   "kind": "train",
+   "state": "done",
+   "status": "UNKNOWN",
+   "after": "",
+   "requires": ""
+  },
+  {
+   "ref": "dieniw/ornith-gui-bench-b17-v22",
+   "path": "phase13-gui/kernel_bench_b17",
+   "kind": "eval",
+   "state": "done",
+   "status": "UNKNOWN",
+   "after": "",
+   "requires": ""
+  },
+  {
+   "ref": "dieniw/ornith-gui-bench-b18-v1",
+   "path": "phase13-gui/kernel_bench_b18",
+   "kind": "eval",
+   "state": "done",
+   "status": "UNKNOWN",
+   "after": "",
+   "requires": ""
+  },
+  {
+   "ref": "dieniw/ornith-gui-sft-v26",
+   "path": "phase13-gui/kernel_v26",
+   "kind": "train",
+   "state": "done",
+   "status": "UNKNOWN",
+   "after": "",
+   "requires": ""
+  },
+  {
+   "ref": "dieniw/ornith-gui-bench-b17-v26",
+   "path": "phase13-gui/kernel_bench_b17_v26",
+   "kind": "eval",
+   "state": "done",
+   "status": "UNKNOWN",
+   "after": "dieniw/ornith-gui-sft-v26",
+   "requires": "dieniw/ornith-gui-lora-v26"
+  },
+  {
+   "ref": "dieniw/ornith-gui-bench-b18-v26",
+   "path": "phase13-gui/kernel_bench_b18_v26",
+   "kind": "eval",
+   "state": "active",
+   "status": "UNKNOWN",
+   "after": "dieniw/ornith-gui-sft-v26",
+   "requires": "dieniw/ornith-gui-lora-v26"
+  },
+  {
+   "ref": "dieniw/ornith-gui-bench-b19-v26",
+   "path": "phase13-gui/kernel_bench_b19",
+   "kind": "eval",
+   "state": "pending",
+   "status": "UNKNOWN",
+   "after": "dieniw/ornith-gui-sft-v26",
+   "requires": "dieniw/ornith-gui-lora-v26"
+  }
+ ],
+ "pushed": null,
+ "download_results": true,
+ "ops_config": {
+  "loop_enabled": true,
+  "upgrade_mode": false,
+  "features": {
+   "auto_push": true,
+   "download_results": true,
+   "heartbeat": true,
+   "hf_sync": true
+  }
+ }
+}
